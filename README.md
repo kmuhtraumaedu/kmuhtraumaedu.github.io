@@ -1,1 +1,5 @@
-# kmuhtraumaedu.github.io
+# 高醫外傷教育訓練團隊官網
+
+- `index.html`：網頁內容與課表
+- `records.js`：課程紀錄
+- `photos/`：課程照片（只放已取得同意、已遮蔽個資的照片）
